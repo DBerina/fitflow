@@ -1,18 +1,18 @@
 # FitFlow
 
-Backend for a fitness center: members, staff, memberships, class bookings and payments.
+Multi-tenant platform for gym chains and their locations: members, staff, memberships, class bookings and payments.
 A learning project built with real industry practices (tests, CI, migrations, security).
 
 ## Tech stack
 
-Java 25 · Spring Boot 4 · PostgreSQL 18 · Maven (wrapper) · Docker Compose · JUnit, AssertJ, Mockito
+Java 25 · Spring Boot 4 · PostgreSQL 18 · Gradle (Kotlin DSL, wrapper) · Docker Compose · JUnit, AssertJ, Mockito
 
 ## Prerequisites
 
 - JDK 25 (Temurin)
 - Docker Desktop
 
-No Maven install needed: the project uses the Maven Wrapper (`./mvnw`).
+No Gradle install needed: the project uses the Gradle Wrapper (`./gradlew`).
 
 ## Run locally
 
@@ -27,7 +27,7 @@ No Maven install needed: the project uses the Maven Wrapper (`./mvnw`).
    ```
 3. Start the app:
    ```bash
-   ./mvnw spring-boot:run
+   ./gradlew bootRun
    ```
 4. Check it:
    - http://localhost:8080/ping
@@ -36,11 +36,11 @@ No Maven install needed: the project uses the Maven Wrapper (`./mvnw`).
 ## Test
 
 ```bash
-./mvnw verify
+./gradlew build
 ```
 
 Postgres must be running for now; Testcontainers will remove that need in Sprint 2.
 
 ## Project status
 
-Sprint 0: project foundation (Spring Boot, Postgres, health checks, smoke test).
+Sprint 0: project foundation (Spring Boot, Postgres, health checks, smoke test, Gradle build).

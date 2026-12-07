@@ -44,3 +44,9 @@ Postgres must be running for now; Testcontainers will remove that need in Sprint
 ## Project status
 
 Sprint 0: project foundation (Spring Boot, Postgres, health checks, smoke test, Gradle build).
+
+## Architecture decisions
+
+Key architecture decisions are recorded as ADRs in [`docs/adr/`](docs/adr/).
+
+- [ADR-0001: Modular monolith](docs/adr/0001-modular-monolith.md)

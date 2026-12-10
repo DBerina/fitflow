@@ -1,3 +1,13 @@
+buildscript {
+	dependencies {
+		constraints {
+			classpath("org.apache.commons:commons-lang3:3.18.0") {
+				because("Dependabot alert #1: StackOverflowError in ClassUtils.getClass before 3.18.0. " +
+						"Build classpath only, via spring-boot-gradle-plugin. Remove once the plugin ships >= 3.18.0.")
+			}
+		}
+	}
+}
 plugins {
 	java
 	id("org.springframework.boot") version "4.2.0"

@@ -11,6 +11,7 @@ permissions:
 jobs:
   build:                          # job ID, your choice
     runs-on: ubuntu-latest
+    timeout-minutes: 15           # fail fast instead of GitHub's 6-hour default
 
     services:
       postgres:

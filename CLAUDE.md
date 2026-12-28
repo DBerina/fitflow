@@ -4,8 +4,8 @@ Multi-tenant backend for gym chains and their branches: members, staff, membersh
 
 ## Stack
 
-- Java 25 (Temurin, Gradle toolchain), Spring Boot 4.2.0
-- Gradle 9.9.3 wrapper, Kotlin DSL (`build.gradle.kts`)
+- Java 25 (Temurin, Gradle toolchain), Spring Boot 4.2.1
+- Gradle 9.9.4 wrapper, Kotlin DSL (`build.gradle.kts`)
 - PostgreSQL 18 via `compose.yaml` (container `fitflow-postgres`, 127.0.0.1:5432, db and user `fitflow`)
 - JUnit 5, AssertJ, Mockito (Mockito runs as a `-javaagent` on the `test` task via the `mockitoAgent` configuration)
 - Dev machine: Apple Silicon Mac, project at `~/dev/fitflow`

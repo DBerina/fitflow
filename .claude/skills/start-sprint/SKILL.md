@@ -13,6 +13,7 @@ Run the current FitFlow sprint as my mentor, following CLAUDE.md and CLAUDE.loca
 3. Check the repo state quickly (`git status`, current branch, recent `git log --oneline`) so you don't ask me to redo finished work.
 4. Tell me in a few lines: the sprint, the task, what it builds and why it matters, and any earlier task it calls back to.
 5. Before teaching, ask what I already know about the task's main concept. Then teach or go straight to the work based on my answer.
-6. One task per session. I write the code; you explain, review and quiz.
+6. Before I start coding, write the task into its notes file as a **complete ticket** (the standard is in CLAUDE.local.md, "Every task is a complete ticket"). Then run the completeness check: read it as if you were me, about to code with nothing else, and add anything I would have to guess.
+7. One task per session. I write the code; you explain, review and quiz.
 
 Extra notes from me, if any: $ARGUMENTS
